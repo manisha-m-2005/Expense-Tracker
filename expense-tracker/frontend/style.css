@@ -1,0 +1,233 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #eef2f7;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+/* ---------- Header ---------- */
+.header {
+    background: #0f1b33;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(15, 27, 51, 0.08);
+}
+
+.section-title {
+    color: #1d4ed8;
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5eaf2;
+}
+
+/* ---------- Form ---------- */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    align-items: end;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-primary {
+    background: #1d4ed8;
+    color: #fff;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background: #1e40af;
+}
+
+.btn-delete {
+    background: #dc2626;
+    color: #fff;
+    padding: 7px 14px;
+    font-size: 0.85rem;
+}
+
+.btn-delete:hover {
+    background: #b91c1c;
+}
+
+/* ---------- Messages ---------- */
+.message {
+    margin-top: 14px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    min-height: 1.2em;
+}
+
+.message.error {
+    color: #dc2626;
+}
+
+.message.success {
+    color: #16a34a;
+}
+
+/* ---------- Table ---------- */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+}
+
+th {
+    background: #0f1b33;
+    color: #fff;
+    text-align: left;
+    padding: 12px 14px;
+    font-size: 0.9rem;
+}
+
+th:first-child { border-top-left-radius: 8px; }
+th:last-child  { border-top-right-radius: 8px; }
+
+td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e5eaf2;
+    font-size: 0.95rem;
+}
+
+tbody tr:hover {
+    background: #f5f8ff;
+}
+
+.empty-row {
+    text-align: center;
+    color: #6b7280;
+    padding: 24px;
+}
+
+.category-tag {
+    display: inline-block;
+    background: #e0e9ff;
+    color: #1d4ed8;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+/* ---------- Total card ---------- */
+.total-card {
+    background: linear-gradient(135deg, #16a34a, #15803d);
+    color: #fff;
+    border-radius: 12px;
+    padding: 22px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
+}
+
+.total-label {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.total-amount {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .header h1 {
+        font-size: 1.3rem;
+        letter-spacing: 2px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .total-card {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+
+    .total-amount {
+        font-size: 1.7rem;
+    }
+}

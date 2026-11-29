@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top header -->
+    <header class="header">
+        <h1>EXPENSE TRACKER</h1>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Expense section -->
+        <section class="card">
+            <h2 class="section-title">Add Expense</h2>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="name">Expense Name</label>
+                    <input type="text" id="name" placeholder="e.g. Lunch">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="">-- Select Category --</option>
+                        <option>Food</option>
+                        <option>Transport</option>
+                        <option>Shopping</option>
+                        <option>Entertainment</option>
+                        <option>Bills</option>
+                        <option>Education</option>
+                        <option>Health</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Amount (₹)</label>
+                    <input type="number" id="amount" placeholder="e.g. 200" min="0" step="0.01">
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date">
+                </div>
+
+                <div class="form-group form-button">
+                    <button id="addBtn" class="btn btn-primary">Add Expense</button>
+                </div>
+            </div>
+
+            <!-- Error / success messages appear here -->
+            <p id="message" class="message"></p>
+        </section>
+
+        <!-- Expense List section -->
+        <section class="card">
+            <h2 class="section-title">Expense List</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Amount (₹)</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="expenseBody">
+                        <!-- Rows are added by script.js -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Total Expense card -->
+        <section class="total-card">
+            <span class="total-label">Total Expense</span>
+            <span class="total-amount" id="totalAmount">₹0.00</span>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
